@@ -1,7 +1,7 @@
-Welcome to the client wiki!
+Welcome to the Cheferon wiki!
 
 * Design Models
-   * Domain Model
+   * [Domain Model](https://github.com/Foodies-cs262/client/wiki/Domain-Model)
    * User Interface Model
    * Deployment Model
 * Supplemental Specification
