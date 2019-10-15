@@ -1,1 +1,1 @@
-[[https://github.com/Foodies-cs262/client/blob/master/Domain_Model.pdf|alt=Domain_Model]]
+![Domain_model](https://github.com/Foodies-cs262/client/blob/master/Domain_Model.pdf)
