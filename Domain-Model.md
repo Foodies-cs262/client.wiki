@@ -1,1 +1,1 @@
-![](C:\Users\spqr9\client\Domain_Model.pdf)
+[[https://github.com/Foodies-cs262/client/blob/master/Domain_Model.pdf|alt=Domain_Model]]
