@@ -4,7 +4,7 @@ Welcome to the Cheferon wiki!
    * [Domain Model](https://github.com/Foodies-cs262/client/wiki/Domain-Model)
    * [User Interface Model](https://github.com/Foodies-cs262/client/wiki/UI-Model)
    * Deployment Model
-* Supplemental Specification
+* [Supplemental Specification](https://github.com/Foodies-cs262/client/wiki/Supplemental-Specification)
 * Presentation slides
 * Usability Testing
    * Script
