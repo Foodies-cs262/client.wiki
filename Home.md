@@ -7,5 +7,5 @@ Welcome to the Cheferon wiki!
 * [Supplemental Specification](https://github.com/Foodies-cs262/client/wiki/Supplemental-Specification)
 * Presentation slides
 * Usability Testing
-   * Script
+   * [Script](https://github.com/Foodies-cs262/client/wiki/Usability-Test-Script)
    * Report
