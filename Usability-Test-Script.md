@@ -1,20 +1,22 @@
 Usability Test: Cheferone (Team G)
 Fall, 2019
 
-### Introduction
+### **Introduction**
 
 Thank you for participating the usability test for our android app. Team Cheferone would like to see first-hand what it’s like for young college students to use the app for the first time, and we hope to improve UI/UX and functionality according to the result.
 
 This test is intended to find flaws in the app. Do not feel pressured to give a right answer or make correct action to satisfy us. Anything you do during the test cannot be wrong. Your honest opinions are the best tool to make our app better down the road.
 
 For the test, we’ll ask you to do certain tasks and we’d like you to think out loud while you’re doing them. If you have questions, feel free to ask. If you have comments, go ahead and say them. We’ll record your comments, but they will remain undisclosed. If, for any reason, you’d like to quit this test, you may do so. 
-Background Questions
+
+**Background Questions**
 
 We presume that you’re a CS 108 students who have been exposed to a android/ios applications. 
 
 Do you live in dorm or apartment? 
 Do you have meal plan or make your own meal? 
 If you make your own meal, do you plan out your meal for a week and make a grocery lists? 
+How do you decided what to cook for your meal? 
 
 Have you used the food-related app before? If so, what’s your primary usage for food apps?
 
@@ -22,19 +24,25 @@ Before you begin, do you have any questions for me?
 
 ###  The Test
 
-1.	Initial impression of UI/UX – Open up the Cheferone app and tell us the initial impression of the Home screen. 
+1.	Initial impression of UI/UX.
+
+A)      What is your impression of the icon and the name "Cheferone?" Could you guess why the app is called "Cheferone?"
+
+
 
 2.	General tasks – I will ask you to do certain tasks, depending on how much time we have together:
 
-A)	App supports recipe search functionality. Can you find a desired recipe? *find a french toast
+A)      Does Everything in the home page make sense without clicking anything?
 
-B)	 Can you open up the web page?
+A)	Can you find a desired recipe? *find a french toast
 
-C)       What do you think "Spice me Up" is? 
+B)	Can you open up the web page?
 
-C)	 Can you navigate to the random recipe list screen?
+C)      What do you think "Spice me Up" is? Does it make sense?
 
-D)	 You can do so by adding recipe into the planner. Can you add the recipe to create your own grocery list?
+C)	Can you navigate to the random recipe list screen?
+
+D)	You can do so by adding recipe into the planner. Can you add the recipe to create your own grocery list?
 
 E)	Once you have added the recipe, find list of ingredients ?
 
