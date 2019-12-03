@@ -28,11 +28,13 @@ Before you begin, do you have any questions for me?
 
 A)	App supports recipe search functionality. Can you find a desired recipe? *find a french toast
 
-B)	Each recipe is directly linked to the website for ingredients and cooking instruction. Can you open up the web page?
+B)	 Can you open up the web page?
 
-C)	Suppose you don’t know what to eat for dinner, and want random suggestion from the app. Can you navigate to the random recipe list screen?
+C)       What do you think "Spice me Up" is? 
 
-D)	Primary purpose of the Cheferone app is to help users create a grocery list. You can do so by adding recipe into the planner. Can you add the recipe to create your own grocery list?
+C)	 Can you navigate to the random recipe list screen?
+
+D)	 You can do so by adding recipe into the planner. Can you add the recipe to create your own grocery list?
 
 E)	Once you have added the recipe, find list of ingredients ?
 
