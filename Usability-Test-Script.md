@@ -24,33 +24,32 @@ Before you begin, do you have any questions for me?
 
 ###  The Test
 
-1.	Initial impression of UI/UX.
+1.Initial impression of UI/UX.
 
-A)      What is your impression of the icon and the name "Cheferone?" Could you guess why the app is called "Cheferone?"
+     A)What is your impression of the icon and the name "Cheferone?" Could you guess why the app is called "Cheferone?"
 
+2.General tasks – I will ask you to do certain tasks, depending on how much time we have together:
 
+     A)Does Everything in the home page make sense without clicking anything?
 
-2.	General tasks – I will ask you to do certain tasks, depending on how much time we have together:
+     B)Can you find a desired recipe? *find a recipe with beef in it
 
-A)      Does Everything in the home page make sense without clicking anything?
-
-A)	Can you find a desired recipe? *find a french toast
-
-B)	Can you open up the web page?
+     B)Can you open up the web page?
 
 C)      What do you think "Spice me Up" is? Does it make sense?
 
 C)	Can you navigate to the random recipe list screen?
 
-D)	You can do so by adding recipe into the planner. Can you add the recipe to create your own grocery list?
+D)	Can you add the recipe to create your own grocery list?
 
-E)	Once you have added the recipe, find list of ingredients ?
+E)	Once you have added the recipe, find list of ingredients?
 
 F)	Can you navigate to the grocery lists to see all the necessary ingredients for your upcoming meals?
 
-G)	As you buy groceries, you can check off the ingredients to prevent yourself from buying same ingredients multiple times. How would you do so?
+G)	As you buy groceries, you want to prevent yourself from buying same ingredients multiple times. How would you do so?
 
-H)	Once you’ve finished the grocery run, you can reset the grocery list blank. Can you clear out the grocery list?
+H)	Can you clear out the grocery list?
+
 
 3.	Final observations – What is you overall impression for the Cheferone app. Do you have any comments or suggestion for the app? How likely would you use the app?
 
