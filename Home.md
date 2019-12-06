@@ -8,4 +8,4 @@ Welcome to the Cheferon wiki!
 * Presentation slides
 * Usability Testing
    * [Script](https://github.com/Foodies-cs262/client/wiki/Usability-Test-Script)
-   * Report
+   * [Report](https://github.com/Foodies-cs262/client/wiki/Usability-Test-Report)
