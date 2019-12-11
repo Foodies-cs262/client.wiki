@@ -1,1 +1,1 @@
-![Deployment Diagram](https://github.com/hp46/CS262_Food/blob/master/Deployment_diagram.pdf)
+![Deployment Diagram](https://github.com/hp46/CS262_Food/blob/master/Deployment%20Diagram.png)
