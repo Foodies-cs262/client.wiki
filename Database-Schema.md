@@ -1,1 +1,46 @@
-Under maintenance. 
+
+--
+-- This SQL script models a database schema for Cheferone.
+--
+--
+--
+
+-- Drop previous versions of the tables if they exist, in reverse order of foreign keys
+DROP TABLE IF EXISTS IngredientTable;
+DROP TABLE IF EXISTS FoodIngredient;
+DROP TABLE IF EXISTS Food;
+
+
+CREATE TABLE Food (
+	ID integer PRIMARY KEY,
+	name varchar(35) NOT NULL,
+	);
+
+CREATE TABLE FoodIngredient (
+	fiID integer NOT NULL,
+	FoodID integer NOT NULL,
+	ingredientID integer,
+	qantity double,
+	);
+
+CREATE TABLE IngredientTable (
+	ID integer NOT NULL,
+	name varchar(35) NOT NULL,
+	);
+
+	
+--
+
+GRANT SELECT ON IngredientTable TO PUBLIC;
+GRANT SELECT ON FoodIngredient TO PUBLIC;
+GRANT SELECT ON Food TO PUBLIC;
+
+
+
+
+INSERT INTO FoodIngredient VALUES (1, 2, 3, 3.5);
+INSERT INTO IngredientTable VALUES (2, "Eggs");
+INSERT INTO Food VALUES (1, "Roasted Chicken");
+
+SELECT quanity FROM FoodIngredient;
+SELECT name FROM IngredientTable;
