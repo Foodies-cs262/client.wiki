@@ -6,7 +6,7 @@ Welcome to the Cheferon wiki!
    * [Deployment Model](https://github.com/Foodies-cs262/client/wiki/Deployment-Model)
    * [Database Schema](https://github.com/Foodies-cs262/client/wiki/Database-Schema)
 * [Supplemental Specification](https://github.com/Foodies-cs262/client/wiki/Supplemental-Specification)
-* Presentation slides
+* [Presentation slides] (https://github.com/Foodies-cs262/client/blob/master/app/CS262_presentation.pdf)
 * Usability Testing
    * [Script](https://github.com/Foodies-cs262/client/wiki/Usability-Test-Script)
    * [Report](https://github.com/Foodies-cs262/client/wiki/Usability-Test-Report)
