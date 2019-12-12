@@ -1,1 +1,1 @@
-![UI model](https://github.com/Foodies-cs262/client/blob/master/UI_Model_Picture.png?raw=true)
+![UI model](https://github.com/hp46/CS262_Food/blob/master/UI_modle-05.png)
