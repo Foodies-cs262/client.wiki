@@ -1,1 +1,0 @@
-https://github.com/Foodies-cs262/client/blob/master/app/CS262_presentation.pdf
