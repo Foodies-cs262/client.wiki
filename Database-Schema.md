@@ -1,11 +1,3 @@
-
---
--- This SQL script models a database schema for Cheferone.
---
---
---
-
--- Drop previous versions of the tables if they exist, in reverse order of foreign keys
 DROP TABLE IF EXISTS IngredientTable;
 DROP TABLE IF EXISTS FoodIngredient;
 DROP TABLE IF EXISTS Food;
